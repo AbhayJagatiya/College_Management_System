@@ -1,0 +1,47 @@
+# 🔥 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# 🔐 Environment
+.env
+.env.*
+
+# 🐍 Virtual Environment
+venv/
+env/
+
+# 📦 Node (Frontend)
+node_modules/
+dist/
+build/
+
+# ⚡ Vite
+.vite/
+
+# 🧾 Logs
+*.log
+
+# 🧠 VS Code
+.vscode/
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 🗄️ Database (local files)
+*.db
+
+# 🔒 Secrets
+*.pem
+*.key
+
+# 🧪 Testing
+.coverage
+htmlcov/
+
+# 🔥 Misc
+*.tmp
+*.bak
